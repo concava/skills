@@ -4,8 +4,9 @@ A Claude Code plugin that bundles the skills I use day to day. Each skill is
 invoked as `/concava:<skill>`, or loaded by Claude automatically when its
 description matches the task.
 
-I did not write these skills. Each one is copied from its original publisher,
-credited below, and kept here so I can install and update them as one plugin.
+Except for `task`, which is my own, I did not write these skills. Each one is
+copied from its original publisher, credited below, and kept here so I can
+install and update them as one plugin.
 
 ## Skills
 
@@ -20,6 +21,7 @@ credited below, and kept here so I can install and update them as one plugin.
 | `codex` | Runs the OpenAI Codex CLI (`codex exec`, `codex resume`) for analysis, refactoring or edits | skills-directory | [skills-directory/skill-codex](https://github.com/skills-directory/skill-codex) | MIT |
 | `ste` | Rewrites text in ASD-STE100 Simplified Technical English so an agent cannot misread it | Dustin Yuchen Teng (danyuchn) | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) | MIT |
 | `agentation` | Adds the Agentation visual feedback toolbar to a Next.js project | Benji Taylor | [benjitaylor/agentation](https://github.com/benjitaylor/agentation/tree/main/skills/agentation) | PolyForm Shield 1.0.0 |
+| `task` | Deepens a task prompt: what a top professional would do, from what raw material, with which methods, and what would show the result is right | Conrad Carbonell | This repo | n/a |
 
 ### Changes from the originals
 
