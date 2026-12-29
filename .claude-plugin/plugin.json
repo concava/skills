@@ -1,6 +1,6 @@
 {
   "name": "concava",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Conrad's personal skills: codebase architecture and design, code review, design grilling, Codex CLI, motion and UI polish, Agentation setup, Simplified Technical English rewrites, task planning, prototyping, UI stress tests, independent reviews, property-based testing and retrospectives.",
   "author": {
     "name": "Conrad Carbonell"
