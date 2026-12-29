@@ -22,6 +22,14 @@ install and update them as one plugin.
 | `ste` | Rewrites text in ASD-STE100 Simplified Technical English so an agent cannot misread it | Dustin Yuchen Teng (danyuchn) | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) | MIT |
 | `agentation` | Adds the Agentation visual feedback toolbar to a Next.js project | Benji Taylor | [benjitaylor/agentation](https://github.com/benjitaylor/agentation/tree/main/skills/agentation) | PolyForm Shield 1.0.0 |
 | `task` | Deepens a task prompt: what a top professional would do, from what raw material, with which methods, and what would show the result is right | Conrad Carbonell | This repo | n/a |
+| `fresh-eyes` | Reviews a plan or diff in a clean context for data loss and incorrect states | One / Google EGM | [OneStack](https://github.com/SoyDonOnega/onestack/tree/79a576832c29e3f10c9a24ea32411ab912ab16e1/skills/fresh-eyes) | Apache-2.0 |
+| `break-ui` | Stress-tests layouts with extreme synthetic data | Emil Kowalski | [OneStack](https://github.com/SoyDonOnega/onestack/tree/79a576832c29e3f10c9a24ea32411ab912ab16e1/skills/break-ui) | MIT |
+| `deslop-ui` | Compares proposed UI simplifications before editing | Grant Evans | [OneStack](https://github.com/SoyDonOnega/onestack/tree/79a576832c29e3f10c9a24ea32411ab912ab16e1/skills/deslop-ui) | MIT |
+| `blast-radius` | Traces downstream effects and checks critical assumptions against CI | Lauren Tan | [OneStack](https://github.com/SoyDonOnega/onestack/tree/79a576832c29e3f10c9a24ea32411ab912ab16e1/skills/blast-radius) | MIT |
+| `prototype` | Builds five interactive alternatives in a standalone HTML replica | One / Matt Pocock | [OneStack](https://github.com/SoyDonOnega/onestack/tree/79a576832c29e3f10c9a24ea32411ab912ab16e1/skills/prototype) | MIT |
+| `mybad` | Challenges a claim using independent research and checks the evidence | One | [OneStack](https://github.com/SoyDonOnega/onestack/tree/79a576832c29e3f10c9a24ea32411ab912ab16e1/skills/mybad) | MIT |
+| `property-based-testing` | Designs tests for invariants across generated inputs | Trail of Bits | [OneStack](https://github.com/SoyDonOnega/onestack/tree/79a576832c29e3f10c9a24ea32411ab912ab16e1/skills/property-based-testing) | CC BY-SA 4.0 |
+| `retro` | Turns session friction into proposed changes to agent instructions and tooling | Matt Pocock | [OneStack](https://github.com/SoyDonOnega/onestack/tree/79a576832c29e3f10c9a24ea32411ab912ab16e1/skills/retro) | MIT |
 
 ### Changes from the originals
 
@@ -29,7 +37,7 @@ install and update them as one plugin.
   `concava:codebase-design`, so the skill finds its sibling inside this plugin.
 - `ste`: renamed from `asd-ste100` to `ste`.
 
-Every other skill is unchanged from its source.
+The eight additions from [OneStack](https://github.com/SoyDonOnega/onestack) are opt-in. Use e.g. `/concava:fresh-eyes diff`. Independent reviews and research require subagents. OneStack packages supporting files and adjusts invocation and UI guidance. Concava makes blast-radius standalone, routes checks to CI or hosted previews, and limits prototype captures to the target window or tab. See [notices](NOTICES.md).
 
 ## Install
 
@@ -38,7 +46,15 @@ Every other skill is unchanged from its source.
 /plugin install concava@concava
 ```
 
+## Weekly upstream report
+
+[GitHub Actions](../../actions/workflows/updates.yml) checks every Monday at 08:17 UTC and on manual dispatch. The run summary shows all comparisons. A single GitHub issue tracks outstanding changes and lookup errors, and closes when everything matches. Pull requests only produce a summary. No upstream files are executed or installed.
+
+[sources.json](sources.json) tracks each external skill by repository, path and commit. The nine original imports use the upstream revision at the time of Concava commit `a00b2e9` as a historical baseline (marked `import-date`). Their exact source revisions were not recorded. For the additions the report checks OneStack and, where available, the original publisher and bundled guides separately. `task` is maintained here.
+
 ## Update a skill
+
+Review the linked changes and preserve local edits, dependencies and notices. Advance only the reviewed source entries to the full commit SHA, removing the historical baseline flag if present. Acknowledge intentionally skipped changes in the PR.
 
 1. Edit the skill under `skills/<name>/SKILL.md`, or copy in a newer version
    from its source above.
@@ -47,7 +63,6 @@ Every other skill is unchanged from its source.
 
 ## Licenses
 
-Each skill keeps the license of its source, listed in the table. The full
-license text and copyright notice for every source is in
+Each skill keeps the license of its source, listed in the table. License texts and links are in
 [NOTICES.md](NOTICES.md). `agentation` is under the PolyForm Shield License
 1.0.0, which permits use but not in a product that competes with Agentation.

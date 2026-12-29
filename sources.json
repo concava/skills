@@ -1,0 +1,149 @@
+[
+  {
+    "skill": "improve-codebase-architecture",
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/improve-codebase-architecture",
+    "commit": "49dd158d1076134a641b33efb035946536778336",
+    "baseline": "import-date"
+  },
+  {
+    "skill": "codebase-design",
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/codebase-design",
+    "commit": "49dd158d1076134a641b33efb035946536778336",
+    "baseline": "import-date"
+  },
+  {
+    "skill": "code-review",
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/code-review",
+    "commit": "49dd158d1076134a641b33efb035946536778336",
+    "baseline": "import-date"
+  },
+  {
+    "skill": "grill-me",
+    "repo": "mattpocock/skills",
+    "path": "skills/productivity/grill-me",
+    "commit": "49dd158d1076134a641b33efb035946536778336",
+    "baseline": "import-date"
+  },
+  {
+    "skill": "better-ui",
+    "repo": "jakubkrehel/skills",
+    "path": "skills/better-ui",
+    "commit": "4c66b1fa86e9ab70187b43d7da9b6fdb29f2ef63",
+    "baseline": "import-date"
+  },
+  {
+    "skill": "motion-design",
+    "repo": "LottieFiles/motion-design-skill",
+    "path": "skills/motion-design",
+    "commit": "f9a8a041b85185ee4881b3471d3415e939aac772",
+    "baseline": "import-date"
+  },
+  {
+    "skill": "codex",
+    "repo": "skills-directory/skill-codex",
+    "path": "plugins/skill-codex/skills/codex",
+    "commit": "97a6da6fca57bd320d232f2f58873f2c8eec6832",
+    "baseline": "import-date"
+  },
+  {
+    "skill": "ste",
+    "repo": "danyuchn/asd-ste100-skill",
+    "path": "SKILL.md",
+    "commit": "5035756ebbda24bc6ad809a9c70bd0bc5053623c",
+    "baseline": "import-date"
+  },
+  {
+    "skill": "agentation",
+    "repo": "benjitaylor/agentation",
+    "path": "skills/agentation",
+    "commit": "0e3236eb1a0f5577852ab7bb5121f5dd46d42f1d",
+    "baseline": "import-date"
+  },
+  {
+    "skill": "fresh-eyes",
+    "repo": "SoyDonOnega/onestack",
+    "path": "skills/fresh-eyes",
+    "commit": "79a576832c29e3f10c9a24ea32411ab912ab16e1"
+  },
+  {
+    "skill": "break-ui",
+    "repo": "SoyDonOnega/onestack",
+    "path": "skills/break-ui",
+    "commit": "79a576832c29e3f10c9a24ea32411ab912ab16e1"
+  },
+  {
+    "skill": "deslop-ui",
+    "repo": "SoyDonOnega/onestack",
+    "path": "skills/deslop-ui",
+    "commit": "79a576832c29e3f10c9a24ea32411ab912ab16e1"
+  },
+  {
+    "skill": "blast-radius",
+    "repo": "SoyDonOnega/onestack",
+    "path": "skills/blast-radius",
+    "commit": "79a576832c29e3f10c9a24ea32411ab912ab16e1"
+  },
+  {
+    "skill": "prototype",
+    "repo": "SoyDonOnega/onestack",
+    "path": "skills/prototype",
+    "commit": "79a576832c29e3f10c9a24ea32411ab912ab16e1"
+  },
+  {
+    "skill": "mybad",
+    "repo": "SoyDonOnega/onestack",
+    "path": "skills/mybad",
+    "commit": "79a576832c29e3f10c9a24ea32411ab912ab16e1"
+  },
+  {
+    "skill": "property-based-testing",
+    "repo": "SoyDonOnega/onestack",
+    "path": "skills/property-based-testing",
+    "commit": "79a576832c29e3f10c9a24ea32411ab912ab16e1"
+  },
+  {
+    "skill": "retro",
+    "repo": "SoyDonOnega/onestack",
+    "path": "skills/retro",
+    "commit": "79a576832c29e3f10c9a24ea32411ab912ab16e1"
+  },
+  {
+    "skill": "retro",
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/retro",
+    "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
+  },
+  {
+    "skill": "blast-radius",
+    "repo": "cursor/plugins",
+    "path": "pstack/skills/blast-radius",
+    "commit": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1"
+  },
+  {
+    "skill": "property-based-testing",
+    "repo": "trailofbits/skills",
+    "path": "plugins/property-based-testing/skills/property-based-testing",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
+  },
+  {
+    "skill": "break-ui",
+    "repo": "emilkowalski/skills",
+    "path": "skills/break-ui",
+    "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+  },
+  {
+    "skill": "deslop-ui",
+    "repo": "gwevans/skills",
+    "path": "skills/deslop-ui",
+    "commit": "0215c2b578d84263fdcf993e3200d635beeb04e6"
+  },
+  {
+    "skill": "retro",
+    "repo": "mattpocock/skills",
+    "path": "skills/productivity/writing-for-agents",
+    "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
+  }
+]
