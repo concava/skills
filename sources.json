@@ -3,57 +3,49 @@
     "skill": "improve-codebase-architecture",
     "repo": "mattpocock/skills",
     "path": "skills/engineering/improve-codebase-architecture",
-    "commit": "49dd158d1076134a641b33efb035946536778336",
-    "baseline": "import-date"
+    "commit": "558baad362af1352fb24c7998d758ba15ed8d581"
   },
   {
     "skill": "codebase-design",
     "repo": "mattpocock/skills",
     "path": "skills/engineering/codebase-design",
-    "commit": "49dd158d1076134a641b33efb035946536778336",
-    "baseline": "import-date"
+    "commit": "558baad362af1352fb24c7998d758ba15ed8d581"
   },
   {
     "skill": "code-review",
     "repo": "mattpocock/skills",
     "path": "skills/engineering/code-review",
-    "commit": "49dd158d1076134a641b33efb035946536778336",
-    "baseline": "import-date"
+    "commit": "558baad362af1352fb24c7998d758ba15ed8d581"
   },
   {
     "skill": "grill-me",
     "repo": "mattpocock/skills",
     "path": "skills/productivity/grill-me",
-    "commit": "49dd158d1076134a641b33efb035946536778336",
-    "baseline": "import-date"
+    "commit": "558baad362af1352fb24c7998d758ba15ed8d581"
   },
   {
     "skill": "better-ui",
     "repo": "jakubkrehel/skills",
     "path": "skills/better-ui",
-    "commit": "4c66b1fa86e9ab70187b43d7da9b6fdb29f2ef63",
-    "baseline": "import-date"
+    "commit": "0c1a63218beb7600046ab5e8b5bd6b6518468a36"
   },
   {
     "skill": "motion-design",
     "repo": "LottieFiles/motion-design-skill",
     "path": "skills/motion-design",
-    "commit": "f9a8a041b85185ee4881b3471d3415e939aac772",
-    "baseline": "import-date"
+    "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb"
   },
   {
     "skill": "codex",
     "repo": "skills-directory/skill-codex",
     "path": "plugins/skill-codex/skills/codex",
-    "commit": "97a6da6fca57bd320d232f2f58873f2c8eec6832",
-    "baseline": "import-date"
+    "commit": "821a99b8ee166c23d621dd932a0a2a0cfdafd599"
   },
   {
     "skill": "ste",
     "repo": "danyuchn/asd-ste100-skill",
     "path": "SKILL.md",
-    "commit": "5035756ebbda24bc6ad809a9c70bd0bc5053623c",
-    "baseline": "import-date"
+    "commit": "d0840dcf1696a499e86b80a1f49af674b53f419c"
   },
   {
     "skill": "agentation",
@@ -132,7 +124,7 @@
     "skill": "break-ui",
     "repo": "emilkowalski/skills",
     "path": "skills/break-ui",
-    "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+    "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
   },
   {
     "skill": "deslop-ui",
@@ -145,5 +137,35 @@
     "repo": "mattpocock/skills",
     "path": "skills/productivity/writing-for-agents",
     "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
+  },
+  {
+    "skill": "ste",
+    "repo": "danyuchn/asd-ste100-skill",
+    "path": "references",
+    "commit": "d0840dcf1696a499e86b80a1f49af674b53f419c"
+  },
+  {
+    "skill": "ste",
+    "repo": "danyuchn/asd-ste100-skill",
+    "path": "examples",
+    "commit": "d0840dcf1696a499e86b80a1f49af674b53f419c"
+  },
+  {
+    "skill": "ste",
+    "repo": "danyuchn/asd-ste100-skill",
+    "path": "scripts",
+    "commit": "d0840dcf1696a499e86b80a1f49af674b53f419c"
+  },
+  {
+    "skill": "improve-codebase-architecture",
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/domain-modeling",
+    "commit": "558baad362af1352fb24c7998d758ba15ed8d581"
+  },
+  {
+    "skill": "improve-codebase-architecture",
+    "repo": "mattpocock/skills",
+    "path": "skills/productivity/grilling",
+    "commit": "558baad362af1352fb24c7998d758ba15ed8d581"
   }
 ]
