@@ -163,3 +163,16 @@ SOFTWARE.
 
 For more information, see https://polyformproject.org/licenses/shield/1.0.0
 ```
+
+## OneStack additions
+
+Imported via [OneStack](https://github.com/SoyDonOnega/onestack/tree/79a576832c29e3f10c9a24ea32411ab912ab16e1). See [source revisions](sources.json) and [OneStack changes](https://github.com/SoyDonOnega/onestack#local-changes).
+
+- [fresh-eyes](skills/fresh-eyes/LICENSE) by One, adapted from [Google EGM](https://github.com/google/elephant-goldfish-model), Apache-2.0. Concava changed the verification instructions.
+- [prototype](skills/prototype/LICENSE) by José Ónega López and Matt Pocock, MIT. Concava narrowed capture and serving scope and adjusted verification.
+- [mybad](skills/mybad/LICENSE) by José Ónega López, MIT.
+- [break-ui](licenses/emilkowalski-skills-MIT.txt) by [Emil Kowalski](https://github.com/emilkowalski/skills), MIT. Concava uses hosted previews.
+- [deslop-ui](licenses/gwevans-skills-MIT.txt) by [Grant Evans](https://github.com/gwevans/skills), MIT.
+- [blast-radius](licenses/pstack-MIT.txt) from [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, MIT. Concava removed external skill dependencies and uses CI.
+- [property-based-testing](https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/property-based-testing/skills/property-based-testing) by Trail of Bits. OneStack made invocation manual. Concava added CI guidance. The adapted skill remains licensed under [CC BY-SA 4.0](licenses/trailofbits-skills-CC-BY-SA-4.0.txt).
+- retro and its writing-for-agents guide by Matt Pocock, MIT (see above).
